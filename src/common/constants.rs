@@ -1,0 +1,15 @@
+pub const SOCKET_PATH: &str = "/dev/socket/hannibomb.sock";
+pub const MODULE_PATH: &str = "/data/adb/modules/hannibomb";
+pub const CONFIG_DIR: &str = "/data/adb/.config/hannibomb";
+pub const SETTINGS_FILE: &str = "/data/adb/.config/hannibomb/settings.toml";
+pub const GAMELIST_FILE: &str = "/data/adb/.config/hannibomb/gamelist.toml";
+pub const LOG_DIR: &str = "/data/adb/hannibomb";
+pub const LOG_FILE: &str = "/data/adb/hannibomb/daemon.log";
+pub const CRASH_LOG_FILE: &str = "/data/adb/hannibomb/crash.log";
+pub const BOOT_ERROR_FILE: &str = "/data/adb/hannibomb/boot_error.log";
+pub const LOCK_FILE: &str = "/data/adb/hannibomb/hannibomb.lock";
+pub const ALIVE_MARKER_FILE: &str = "/data/adb/hannibomb/alive.marker";
+pub const SIGNAL_MARKER_FILE: &str = "/data/adb/hannibomb/signal.marker";
+pub const DROPBOX_DIR: &str = "/data/adb/hannibomb/dropbox";
+pub const PROTOCOL_VERSION: u32 = 1;
+pub const SERVICE_SCRIPT: &str = "/data/adb/modules/hannibomb/service.sh";

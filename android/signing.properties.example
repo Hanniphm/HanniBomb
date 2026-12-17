@@ -1,0 +1,11 @@
+## Hannibomb keystore configuration
+##
+## Copy this file to `signing.properties` (gitignored) and fill in
+## with your own keystore. The release build picks it up
+## automatically; without it the debug signing config is used so
+## the build still produces a runnable APK for local testing.
+
+KEYSTORE_PATH=../keystores/hannibomb.keystore
+KEYSTORE_PASSWORD=
+KEY_ALIAS=hannibomb
+KEY_PASSWORD=

@@ -1,0 +1,23 @@
+name: Build hannibomb
+
+on:
+  workflow_dispatch:
+    inputs:
+      variant:
+        description: Build variant
+        type: choice
+        options:
+          - Nightly
+          - Release
+        default: Nightly
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    uses: ./.github/workflows/build-jobs.yml
+    with:
+      variant: ${{ inputs.variant }}
+    secrets: inherit

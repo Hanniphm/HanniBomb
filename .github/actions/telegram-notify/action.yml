@@ -1,0 +1,75 @@
+name: Telegram Notify
+description: Send notification to Telegram
+
+inputs:
+  bot_token:
+    description: Telegram Bot Token
+    required: true
+  chat_id:
+    description: Telegram Chat ID
+    required: true
+  api_id:
+    description: Telegram API ID
+    required: true
+  api_hash:
+    description: Telegram API hash
+    required: true
+  type:
+    description: Notification type (start, complete, failure)
+    required: true
+    default: complete
+  build_type:
+    description: Build flavor shown in the notification
+    required: false
+    default: Build
+  zip_file:
+    description: Path to zip file (for complete notification)
+    required: false
+  apk_file:
+    description: Path to APK embedded as hannibomb.apk (for complete notification)
+    required: false
+  sha_file:
+    description: Path to sha256 checksum file (for complete notification)
+    required: false
+  delete_message_id:
+    description: Message ID to delete after sending (optional)
+    required: false
+    default: ""
+  run_started_at:
+    description: UTC timestamp emitted by the start notification
+    required: false
+    default: ""
+outputs:
+  message_id:
+    description: Sent message ID (for later deletion)
+    value: ${{ steps.send.outputs.message_id }}
+  started_at:
+    description: UTC timestamp when the start notification was sent
+    value: ${{ steps.send.outputs.started_at }}
+
+runs:
+  using: composite
+  steps:
+    - name: Send Notification
+      id: send
+      shell: bash
+      env:
+        BOT_TOKEN: ${{ inputs.bot_token }}
+        CHAT_ID: ${{ inputs.chat_id }}
+        TG_API_ID: ${{ inputs.api_id }}
+        TG_API_HASH: ${{ inputs.api_hash }}
+        NOTIFY_TYPE: ${{ inputs.type }}
+        BUILD_TYPE: ${{ inputs.build_type }}
+        ZIP_PATH: ${{ inputs.zip_file }}
+        APK_PATH: ${{ inputs.apk_file }}
+        SHA_PATH: ${{ inputs.sha_file }}
+        DELETE_MSG_ID: ${{ inputs.delete_message_id }}
+        RUN_STARTED_AT: ${{ inputs.run_started_at }}
+        COMMIT_URL: ${{ github.server_url }}/${{ github.repository }}/commit/${{ github.sha }}
+        WORKFLOW_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      run: |
+        export COMMIT_MSG="$(git log -1 --pretty=%s 2>/dev/null || echo 'CI Build')"
+        export COMMIT_HASH="$(git rev-parse --short HEAD 2>/dev/null || echo '')"
+        python3 -m venv "$RUNNER_TEMP/telegram-notify-venv"
+        "$RUNNER_TEMP/telegram-notify-venv/bin/pip" install --disable-pip-version-check -r .github/actions/telegram-notify/requirements.txt
+        "$RUNNER_TEMP/telegram-notify-venv/bin/python" .github/actions/telegram-notify/notify.py

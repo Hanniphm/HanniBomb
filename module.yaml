@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/KernelSU-Modules/tools/main/schemas/module.schema.json
+schemaVersion: 1
+id: hannibomb
+name: hannibomb
+summary: Yet Another Android Performance Optimizer
+description: README.md
+icon: doc/asset/icon.png
+license: GPL-3.0
+homepage: https://github.com/hanni_phmm/hannibomb
+support: https://github.com/hanni_phmm/hannibomb/issues
+authors:
+  - name: hanni_phmm
+    url: https://github.com/hanni_phmm
+tags:
+  - system
+  - daemon
+  - utility
+compatibility:
+  androidMinApi: 33
+  architectures:
+    - arm64-v8a
+release:
+  assetPattern: "hannibomb-*-release.zip"

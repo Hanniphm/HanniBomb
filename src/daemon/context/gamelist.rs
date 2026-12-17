@@ -114,7 +114,7 @@ impl DaemonContext {
                 active_mode,
                 screen_awake,
                 battery_saver,
-                new_settings.respect_battery_saver,
+                new_settings.daemon.respect_battery_saver,
                 game_override.as_deref(),
             ) {
                 crate::platform::cpu::governor::set_governor_cached(&new_gov);

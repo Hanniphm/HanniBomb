@@ -146,11 +146,11 @@
     <string name="net_no_algorithms">No algorithms detected</string>
     <string name="net_apply">Apply</string>
     <string name="net_wifi_backup_section">WI-FI NETWORK BACKUP</string>
-    <string name="net_wifi_backup_description">Export or restore Android's native WifiConfigStore.xml. It contains saved Wi-Fi credentials in readable XML. Keep this file private and use a backup from a compatible Android version.</string>
+    <string name="net_wifi_backup_description">Export or restore Android\'s native WifiConfigStore.xml. It contains saved Wi-Fi credentials in readable XML. Keep this file private and use a backup from a compatible Android version.</string>
     <string name="net_backup_xml">Backup XML</string>
     <string name="net_restore_xml">Restore XML</string>
     <string name="net_restore_wifi_title">Restore Wi-Fi networks?</string>
-    <string name="net_restore_wifi_message">This replaces Android's saved-network store, including saved Wi-Fi credentials. hannibomb saves a private safety copy and validates the imported XML first. Turn Wi-Fi off before restoring, then reboot Android to reload the network store.</string>
+    <string name="net_restore_wifi_message">This replaces Android\'s saved-network store, including saved Wi-Fi credentials. hannibomb saves a private safety copy and validates the imported XML first. Turn Wi-Fi off before restoring, then reboot Android to reload the network store.</string>
     <string name="net_restore">Restore</string>
     <string name="net_cancel">Cancel</string>
     <string name="net_invalid_wifi_xml">Invalid or unsupported Android Wi-Fi XML. The system file was not changed.</string>

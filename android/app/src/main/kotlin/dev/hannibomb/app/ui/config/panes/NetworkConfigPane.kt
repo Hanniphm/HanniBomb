@@ -213,7 +213,7 @@ fun NetworkConfigPane() {
                                     linkTest = test
                                     working = false
                                     if (test == null) notify(context.getString(R.string.net_root_test_required))
-                                },
+                                }
                             },
                             enabled = !working,
                         ) { Text(stringResource(R.string.net_test_latency)) }

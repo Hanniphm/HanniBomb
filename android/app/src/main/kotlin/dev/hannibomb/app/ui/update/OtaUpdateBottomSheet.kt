@@ -52,7 +52,7 @@ import dev.hannibomb.app.ui.theme.HannibombTokens
 import dev.hannibomb.app.ui.theme.ExpTitleTypography
 import dev.hannibomb.app.ui.theme.GoogleSansRounded
 
-private const val RELEASES_FALLBACK_URL = "https://github.com/hanni_phmm/hannibomb/releases/latest"
+private const val RELEASES_FALLBACK_URL = "https://github.com/Hanniphm/Hannibomb/releases/latest"
 
 private val SheetTopShape = RoundedCornerShape(topStart = HannibombTokens.rounding.extraLarge, topEnd = HannibombTokens.rounding.extraLarge)
 private val SecondaryButtonShape = RoundedCornerShape(HannibombTokens.rounding.large)

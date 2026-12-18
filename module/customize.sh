@@ -76,7 +76,7 @@ verify_sha256() {
     ui_print "  Actual:   ${actual_hash:0:16}..."
     ui_print ""
     ui_print "The module file is corrupted or incomplete."
-    ui_print "Download again from: https://github.com/hanni_phmm/hannibomb/releases"
+    ui_print "Download again from: https://github.com/Hanniphm/Hannibomb/releases"
     ui_print ""
     abort "! Installation aborted (integrity check failed)"
   fi

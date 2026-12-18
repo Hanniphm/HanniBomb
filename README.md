@@ -6,8 +6,8 @@
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=222" alt="Kotlin">
   <img src="https://img.shields.io/badge/Android-13%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=222" alt="Android 13+">
-  <a href="https://github.com/hanni_phmm/hannibomb"><img src="https://img.shields.io/badge/Project-hannibomb-8A2BE2?style=for-the-badge&logo=github&logoColor=white&labelColor=222" alt="hannibomb project"></a>
-  <a href="https://github.com/hanni_phmm/hannibomb/releases"><img src="https://img.shields.io/github/v/release/hanni_phmm/hannibomb?label=Release&style=for-the-badge&logo=github&logoColor=white&labelColor=222" alt="Latest Release"></a>
+  <a href="https://github.com/Hanniphm/Hannibomb"><img src="https://img.shields.io/badge/Project-hannibomb-8A2BE2?style=for-the-badge&logo=github&logoColor=white&labelColor=222" alt="hannibomb project"></a>
+  <a href="https://github.com/Hanniphm/Hannibomb/releases"><img src="https://img.shields.io/github/v/release/Hanniphm/Hannibomb?label=Release&style=for-the-badge&logo=github&logoColor=white&labelColor=222" alt="Latest Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/GPLv3-white?style=for-the-badge&logo=gnu&logoColor=white&label=License&labelColor=222" alt="License"></a>
 </p>
 
@@ -36,9 +36,9 @@ Maintained by **hanni_phmm**.
 
 ## Resources
 
-- [Releases](https://github.com/hanni_phmm/hannibomb/releases)
-- [Issue Tracker](https://github.com/hanni_phmm/hannibomb/issues)
-- [Source Repository](https://github.com/hanni_phmm/hannibomb)
+- [Releases](https://github.com/Hanniphm/Hannibomb/releases)
+- [Issue Tracker](https://github.com/Hanniphm/Hannibomb/issues)
+- [Source Repository](https://github.com/Hanniphm/Hannibomb)
 
 ## Attribution
 

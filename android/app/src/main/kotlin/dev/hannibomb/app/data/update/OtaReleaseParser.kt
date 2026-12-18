@@ -5,7 +5,7 @@ import java.net.URI
 import java.security.MessageDigest
 import java.util.Locale
 
-private const val DEFAULT_RELEASES_URL = "https://github.com/hanni_phmm/hannibomb/releases/latest"
+private const val DEFAULT_RELEASES_URL = "https://github.com/Hanniphm/Hannibomb/releases/latest"
 
 data class SemVer(
     val major: Int,
@@ -239,8 +239,8 @@ fun isSafeGithubUrl(url: String): Boolean {
     val host = uri.host?.lowercase(Locale.US) ?: return false
     val path = uri.path ?: ""
     return when (host) {
-        "github.com" -> path.startsWith("/hanni_phmm/hannibomb", ignoreCase = true)
-        "raw.githubusercontent.com" -> path.startsWith("/hanni_phmm/hannibomb/", ignoreCase = true)
+        "github.com" -> path.startsWith("/Hanniphm/Hannibomb", ignoreCase = true)
+        "raw.githubusercontent.com" -> path.startsWith("/Hanniphm/Hannibomb/", ignoreCase = true)
         "objects.githubusercontent.com",
         "release-assets.githubusercontent.com",
         "github-releases.githubusercontent.com",

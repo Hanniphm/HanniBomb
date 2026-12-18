@@ -26,7 +26,7 @@ import androidx.compose.ui.unit.dp
 import dev.hannibomb.app.R
 import dev.hannibomb.app.ui.theme.GoogleSansRounded
 
-const val GITHUB_REPO_URL = "https://github.com/hanni_phmm/hannibomb"
+const val GITHUB_REPO_URL = "https://github.com/Hanniphm/Hannibomb"
 
 private val RepositoryRowShape = itemShapeFor(0, 1)
 private val BadgeShape = RoundedCornerShape(14.dp)

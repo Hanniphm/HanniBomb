@@ -283,7 +283,7 @@ fun HomeScreen(
                                     onContainerColor = MaterialTheme.colorScheme.onPrimaryContainer,
                                     shape = RoundedCornerShape(24.dp),
                                     onClick = {
-                                        uriHandler.openUri("https://github.com/hanni_phmm/hannibomb#readme")
+                                        uriHandler.openUri("https://github.com/Hanniphm/Hannibomb#readme")
                                     },
                                 )
                                 HomeLinkRow(
@@ -294,7 +294,7 @@ fun HomeScreen(
                                     onContainerColor = MaterialTheme.colorScheme.onSecondaryContainer,
                                     shape = RoundedCornerShape(24.dp),
                                     onClick = {
-                                        uriHandler.openUri("https://github.com/hanni_phmm/hannibomb")
+                                        uriHandler.openUri("https://github.com/Hanniphm/Hannibomb")
                                     },
                                 )
                             }

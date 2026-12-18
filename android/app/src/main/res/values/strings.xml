@@ -658,7 +658,7 @@
     <string name="ota_title_up_to_date">Up to Date</string>
     <string name="ota_title_error">Update Check Failed</string>
     <string name="ota_title_checking">Checking Updates</string>
-    <string name="ota_subtitle_github">GitHub Releases (hanni_phmm/hannibomb)</string>
+    <string name="ota_subtitle_github">GitHub Releases (Hanniphm/Hannibomb)</string>
     <string name="ota_checking_message">Checking latest release…</string>
     <string name="ota_checking_sub">Fetching release metadata from GitHub</string>
     <string name="ota_up_to_date_body">hannibomb v%1$s is the latest release</string>

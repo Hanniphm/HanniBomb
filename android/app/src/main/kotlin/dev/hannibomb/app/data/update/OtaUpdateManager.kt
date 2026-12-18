@@ -14,8 +14,8 @@ import java.io.FileOutputStream
 import java.net.HttpURLConnection
 import java.net.URL
 
-private const val RELEASES_LATEST_API = "https://api.github.com/repos/hanni_phmm/hannibomb/releases/latest"
-private const val FALLBACK_UPDATE_JSON_URL = "https://raw.githubusercontent.com/hanni_phmm/hannibomb/main/update.json"
+private const val RELEASES_LATEST_API = "https://api.github.com/repos/Hanniphm/Hannibomb/releases/latest"
+private const val FALLBACK_UPDATE_JSON_URL = "https://raw.githubusercontent.com/Hanniphm/Hannibomb/main/update.json"
 private const val MODULE_PROP_PATH = "/data/adb/modules/hannibomb/module.prop"
 private const val OTA_TEMP_ZIP = "/data/local/tmp/hannibomb-ota.zip"
 private const val OTA_STATUS_FILE = "/data/local/tmp/hannibomb-ota.status"
@@ -362,7 +362,7 @@ class OtaUpdateManager private constructor(
                     if (isMarkdownReleaseUrl(fallback.htmlUrl)) {
                         fallback.htmlUrl
                     } else {
-                        "https://raw.githubusercontent.com/hanni_phmm/hannibomb/${fallback.tagName}/RELEASE.md"
+                        "https://raw.githubusercontent.com/Hanniphm/Hannibomb/${fallback.tagName}/RELEASE.md"
                     }
                 val notes = fetchText(notesUrl).getOrNull()?.trim().orEmpty()
                 return Result.success(fallback.copy(changelog = notes) to json)

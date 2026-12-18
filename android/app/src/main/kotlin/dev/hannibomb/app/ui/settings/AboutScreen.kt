@@ -54,7 +54,7 @@ import dev.hannibomb.app.viewmodel.AboutViewModel
 
 private const val OWNER_LOGIN = "hanni_phmm"
 private const val REPO_NAME = "hannibomb"
-private const val DOCS_URL = "https://github.com/hanni_phmm/hannibomb#readme"
+private const val DOCS_URL = "https://github.com/Hanniphm/Hannibomb#readme"
 private const val LICENSE_URL = "https://github.com/$OWNER_LOGIN/$REPO_NAME/blob/main/LICENSE"
 
 @Composable

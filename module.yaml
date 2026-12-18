@@ -6,11 +6,11 @@ summary: Yet Another Android Performance Optimizer
 description: README.md
 icon: doc/asset/icon.png
 license: GPL-3.0
-homepage: https://github.com/hanni_phmm/hannibomb
-support: https://github.com/hanni_phmm/hannibomb/issues
+homepage: https://github.com/Hanniphm/Hannibomb
+support: https://github.com/Hanniphm/Hannibomb/issues
 authors:
   - name: hanni_phmm
-    url: https://github.com/hanni_phmm
+    url: https://github.com/Hanniphm
 tags:
   - system
   - daemon

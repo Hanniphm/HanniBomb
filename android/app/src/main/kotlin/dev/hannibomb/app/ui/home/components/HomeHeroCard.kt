@@ -256,7 +256,7 @@ fun HannibombInfoBottomSheet(
             // Card 2: Documentation Card
             Surface(
                 onClick = {
-                    uriHandler.openUri("https://github.com/hanni_phmm/hannibomb#readme")
+                    uriHandler.openUri("https://github.com/Hanniphm/Hannibomb#readme")
                 },
                 shape = RoundedCornerShape(24.dp),
                 color = monetCardColor(tintRatio = 0.16f),
@@ -352,7 +352,7 @@ fun HannibombInfoBottomSheet(
 
                     FilledTonalButton(
                         onClick = {
-                            uriHandler.openUri("https://github.com/hanni_phmm/hannibomb/issues")
+                            uriHandler.openUri("https://github.com/Hanniphm/Hannibomb/issues")
                         },
                         modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp),
                         shape = RoundedCornerShape(16.dp),
@@ -367,7 +367,7 @@ fun HannibombInfoBottomSheet(
 
                     Button(
                         onClick = {
-                            uriHandler.openUri("https://github.com/hanni_phmm/hannibomb/issues/new")
+                            uriHandler.openUri("https://github.com/Hanniphm/Hannibomb/issues/new")
                         },
                         modifier = Modifier.fillMaxWidth(),
                         shape = RoundedCornerShape(16.dp),

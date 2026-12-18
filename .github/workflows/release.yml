@@ -191,7 +191,7 @@ jobs:
               "KEY_PASSWORD": os.environ["KEYSTORE_KEY_PASSWORD"],
           }
           Path("android/signing.properties").write_text(
-              "".join(f"{key}={escape_property(value)}\\n" for key, value in values.items()),
+              "".join(f"{key}={escape_property(value)}\n" for key, value in values.items()),
               encoding="latin-1",
           )
           PY

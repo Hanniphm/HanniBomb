@@ -33,13 +33,13 @@ validate_android_sdk() {
 }
 
 print_banner() {
-  ui_print "    ___               _               "
-  ui_print "   /   |  __  _______(_)__  _____     "
-  ui_print '  / /| | / / / / ___/ / / / / __ \    '
-  ui_print " / ___ |/ /_/ / /  / / /_/ / /_/ /    "
-  ui_print '/_/  |_|\__,_/_/  /_/\__, /\__,_/     '
-  ui_print "                    /____/            "
-  ui_print ""
+    ui_print
+    ui_print " #  #   ##   #  #  #  #  ####  ###    ##   #   #  ### "
+    ui_print " #  #  #  #  ## #  ## #   ##   #  #  #  #  ## ##  #  #"
+    ui_print " ####  ####  # ##  # ##   ##   ###   #  #  # # #  ### "
+    ui_print " #  #  #  #  #  #  #  #   ##   #  #  #  #  #   #  #  #"
+    ui_print " #  #  #  #  #  #  #  #  ####  ###    ##   #   #  ### "
+    ui_print
   ui_print "- Device: $(getprop ro.product.model) ($ARCH)"
   ui_print "- Android: $(getprop ro.build.version.release) (SDK $(getprop ro.build.version.sdk))"
 }
